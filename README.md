@@ -1,33 +1,35 @@
-# Hi, I'm Rutuja Thorat! 👋
+# Rutuja Thorat | Data Analyst Portfolio
 
-### Aspiring Data Analyst | SQL | Python | Power BI | Excel
+Computer Engineering graduate building practical skills in data analysis, business intelligence and reporting.
 
-I'm a Computer Engineering graduate passionate about Data Analytics, Business Intelligence and transforming raw data into meaningful insights.
+## Skills
+- **SQL & Databases:** SQL, MySQL
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **BI & Reporting:** Power BI, Excel, DAX, Power Query
+- **Analytics:** Data cleaning, exploratory data analysis, data visualization, KPI reporting
+- **Tools:** Jupyter Notebook, Git, GitHub, VS Code
 
-### 🛠️ Technical Skills
+## Featured Projects
+| Project | Focus | Repository |
+|---|---|---|
+| Student Performance Analyzer | Student data analysis and reporting | [View project](https://github.com/rututhorat/Student-Performance-Analyzer) |
+| Power BI | Dashboard and business intelligence work | [View repository](https://github.com/rututhorat/PowerBI) |
+| Unemployment Analysis | Exploratory analysis and visualization | [View project](https://github.com/rututhorat/-CodeAlpha_Unemployment) |
+| Sales Prediction | Data analysis and predictive modeling | [View project](https://github.com/rututhorat/CodeAlpha_Sales_Prediction) |
 
-- **Languages:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis
-- **Visualization:** Power BI, Matplotlib, Seaborn
-- **Database:** MySQL
-- **Tools:** Excel, Jupyter Notebook, Git, GitHub
+## Internship
+**Data Science Intern, CodeAlpha | Feb 2025 – Mar 2025**
+- Worked on a data science project involving online payment fraud detection.
+- Practised data preprocessing, exploratory analysis and visualization using Python libraries.
 
-### 📊 Featured Projects
+## Education
+**Bachelor of Engineering, Computer Engineering** | 2026
 
-1. [Student Performance Analyzer](https://github.com/rututhorat/Student-Performance-Analyzer)
-2. [Power BI Dashboard](https://github.com/rututhorat/PowerBI)
-3. [Unemployment Analysis](https://github.com/rututhorat/-CodeAlpha_Unemployment)
-4. [Sales Prediction](https://github.com/rututhorat/CodeAlpha_Sales_Prediction)
+## Currently Developing
+Advanced SQL, Power BI and DAX, statistics, Python analytics and business problem-solving.
 
-### 🎓 Education
+## Connect
+- [LinkedIn](https://www.linkedin.com/in/rutuja-thorat-9483b2298/)
+- [GitHub](https://github.com/rututhorat)
+- [Portfolio website repository](https://github.com/rututhorat/rutuja-portfolio)
 
-Bachelor of Engineering in Computer Engineering
-
-### 🌱 Currently Learning
-
-Advanced SQL | Power BI | DAX | Python | Statistics | Business Analytics
-
-### 📫 Connect With Me
-
-- GitHub: https://github.com/rututhorat
-- LinkedIn: https://www.linkedin.com/in/rutuja-thorat-9483b2298/
